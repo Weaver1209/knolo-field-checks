@@ -1,0 +1,188 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "8bde2c3e004e3e7067d99b98b29b87378048a094b4d72e8b3e1adc773f0dc19a",
+    "stateRoot": "sha256-62c3a9f282ae8f529c7a6355b88f78ee47c57c5b3c65e275a077ba48922f7fc9"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_0b5dff533ba84287853b4d63",
+    "createdAt": "2026-12-13T06:17:48.079Z",
+    "imageId": "skills",
+    "byteSha256": "8bde2c3e004e3e7067d99b98b29b87378048a094b4d72e8b3e1adc773f0dc19a",
+    "stateRoot": "sha256-62c3a9f282ae8f529c7a6355b88f78ee47c57c5b3c65e275a077ba48922f7fc9",
+    "query": "Why does 12.1 degrees display as 12°05′59′′, and how should a DMS formatter carry seconds and preserve the hemisphere?",
+    "match": "partial",
+    "hitCount": 5,
+    "durationMs": 12,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-62c3a9f282ae8f529c7a6355b88f78ee47c57c5b3c65e275a077ba48922f7fc9",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "does",
+              "phrase": false
+            },
+            {
+              "text": "12.1",
+              "phrase": false
+            },
+            {
+              "text": "degrees",
+              "phrase": false
+            },
+            {
+              "text": "display",
+              "phrase": false
+            },
+            {
+              "text": "12°05′59′′,",
+              "phrase": false
+            },
+            {
+              "text": "dms",
+              "phrase": false
+            },
+            {
+              "text": "formatter",
+              "phrase": false
+            },
+            {
+              "text": "carry",
+              "phrase": false
+            },
+            {
+              "text": "seconds",
+              "phrase": false
+            },
+            {
+              "text": "preserve",
+              "phrase": false
+            },
+            {
+              "text": "hemisphere?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-0356a4aa849e6b30bb592e888e8c2d19ab73d607d42f4f4d30aa664fbaf4e8b0",
+      "hits": [
+        {
+          "objectId": "sha256-c5d0074066b6c743bb13bb4bd6287d25ccc48084c3bf56822586e6c61359ac75",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-da0a457d261b449e5b0cec3909aec602de6789da6ce9e862eecf21e3c391ad4b",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d5d348582c1f4277aa38f56e4787b9a74bc3e53fa97fb674ebafb81352912622",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2bbc229932d344b77dd57b773208291afe34d30a3ae8fbd6bf90f218c2b7e02e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d07e92d80641f723c343c4b92c82e02848cb764819703da80ab924f9ea9b569e",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-c866d028c97a43b98914df9c4cb4635ec574ae557989e5ce0ece65aafa085263"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-62c3a9f282ae8f529c7a6355b88f78ee47c57c5b3c65e275a077ba48922f7fc9",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-0356a4aa849e6b30bb592e888e8c2d19ab73d607d42f4f4d30aa664fbaf4e8b0",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-c5d0074066b6c743bb13bb4bd6287d25ccc48084c3bf56822586e6c61359ac75",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-da0a457d261b449e5b0cec3909aec602de6789da6ce9e862eecf21e3c391ad4b",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d5d348582c1f4277aa38f56e4787b9a74bc3e53fa97fb674ebafb81352912622",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2bbc229932d344b77dd57b773208291afe34d30a3ae8fbd6bf90f218c2b7e02e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d07e92d80641f723c343c4b92c82e02848cb764819703da80ab924f9ea9b569e",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-3cdaa4dc1b3c35e3ad69a3f3d18a36b5e318d726adbd1314b37a6be20a8327da"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-c5d0074066b6c743bb13bb4bd6287d25ccc48084c3bf56822586e6c61359ac75",
+        "start": 0,
+        "end": 975
+      },
+      {
+        "objectId": "sha256-da0a457d261b449e5b0cec3909aec602de6789da6ce9e862eecf21e3c391ad4b",
+        "start": 0,
+        "end": 808
+      },
+      {
+        "objectId": "sha256-d5d348582c1f4277aa38f56e4787b9a74bc3e53fa97fb674ebafb81352912622",
+        "start": 0,
+        "end": 400
+      },
+      {
+        "objectId": "sha256-2bbc229932d344b77dd57b773208291afe34d30a3ae8fbd6bf90f218c2b7e02e",
+        "start": 0,
+        "end": 946
+      },
+      {
+        "objectId": "sha256-d07e92d80641f723c343c4b92c82e02848cb764819703da80ab924f9ea9b569e",
+        "start": 0,
+        "end": 382
+      }
+    ]
+  }
+}

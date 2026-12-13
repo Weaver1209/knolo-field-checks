@@ -1,0 +1,179 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "162a7bb8f757497a1967d25c559b79c0dd5147f23e990c8acea47683ad69888b",
+    "stateRoot": "sha256-15ba6770f16fe6d4e48fe2cee729dfc92eb36fcd3f7a3ddddea3ed8e4c54719b"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_69fad3e1ecac4aaa957bfc2e",
+    "createdAt": "2026-12-13T06:17:52.588Z",
+    "imageId": "skills",
+    "byteSha256": "162a7bb8f757497a1967d25c559b79c0dd5147f23e990c8acea47683ad69888b",
+    "stateRoot": "sha256-15ba6770f16fe6d4e48fe2cee729dfc92eb36fcd3f7a3ddddea3ed8e4c54719b",
+    "query": "How do I compute an XYZ Web Mercator tile at the date line or the polar cutoff without requesting an out-of-range tile?",
+    "match": "any",
+    "hitCount": 4,
+    "durationMs": 9,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-15ba6770f16fe6d4e48fe2cee729dfc92eb36fcd3f7a3ddddea3ed8e4c54719b",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "compute",
+              "phrase": false
+            },
+            {
+              "text": "xyz",
+              "phrase": false
+            },
+            {
+              "text": "web",
+              "phrase": false
+            },
+            {
+              "text": "mercator",
+              "phrase": false
+            },
+            {
+              "text": "tile",
+              "phrase": false
+            },
+            {
+              "text": "date",
+              "phrase": false
+            },
+            {
+              "text": "line",
+              "phrase": false
+            },
+            {
+              "text": "polar",
+              "phrase": false
+            },
+            {
+              "text": "cutoff",
+              "phrase": false
+            },
+            {
+              "text": "requesting",
+              "phrase": false
+            },
+            {
+              "text": "out-of-range",
+              "phrase": false
+            },
+            {
+              "text": "tile?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-5589438cee8c7c6dd244286438578e4727aa2e3b6265b4a9c78d182ba91ac272",
+      "hits": [
+        {
+          "objectId": "sha256-64337851b86ea2857065df0cee7526c65a38f447301bc768a6e02660f857da0d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a4cafa09bcd4d12caeca5449204d110d9105fafa2611fecfe4959e468bceba13",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-16cbc8bc6672ac5c6854b89cafdbab687b13fffbffbd6d1fc95cc503a7b5f64b",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-29d6c37c43f3a62cb570d918a68b784fdf3b78ba46a40068f0c6e2d14205e5d1",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-80630e3cb15bd8d859def58368ba2b8cfb8ae0863479b66652a2ef63cb1ca960"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-15ba6770f16fe6d4e48fe2cee729dfc92eb36fcd3f7a3ddddea3ed8e4c54719b",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-5589438cee8c7c6dd244286438578e4727aa2e3b6265b4a9c78d182ba91ac272",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-64337851b86ea2857065df0cee7526c65a38f447301bc768a6e02660f857da0d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a4cafa09bcd4d12caeca5449204d110d9105fafa2611fecfe4959e468bceba13",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-16cbc8bc6672ac5c6854b89cafdbab687b13fffbffbd6d1fc95cc503a7b5f64b",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-29d6c37c43f3a62cb570d918a68b784fdf3b78ba46a40068f0c6e2d14205e5d1",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-fa54958378250feef51781e739b0d706c21ca37c2c08845d6041a9db7ddd3d85"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-64337851b86ea2857065df0cee7526c65a38f447301bc768a6e02660f857da0d",
+        "start": 0,
+        "end": 958
+      },
+      {
+        "objectId": "sha256-a4cafa09bcd4d12caeca5449204d110d9105fafa2611fecfe4959e468bceba13",
+        "start": 0,
+        "end": 903
+      },
+      {
+        "objectId": "sha256-16cbc8bc6672ac5c6854b89cafdbab687b13fffbffbd6d1fc95cc503a7b5f64b",
+        "start": 0,
+        "end": 726
+      },
+      {
+        "objectId": "sha256-29d6c37c43f3a62cb570d918a68b784fdf3b78ba46a40068f0c6e2d14205e5d1",
+        "start": 0,
+        "end": 450
+      }
+    ]
+  }
+}

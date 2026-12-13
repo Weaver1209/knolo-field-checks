@@ -1,0 +1,187 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "ed4fe61e508bd5be1e3ba80ddd863f2ee9f6355bc4128d17773245b6083335e9",
+    "stateRoot": "sha256-26c45be01831efd18cec84072c39b721993b69d8fcaeadcf9b934989a1ba9bd3"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_88f755b216bb4635b986d3ec",
+    "createdAt": "2026-12-13T06:17:50.206Z",
+    "imageId": "skills",
+    "byteSha256": "ed4fe61e508bd5be1e3ba80ddd863f2ee9f6355bc4128d17773245b6083335e9",
+    "stateRoot": "sha256-26c45be01831efd18cec84072c39b721993b69d8fcaeadcf9b934989a1ba9bd3",
+    "query": "How do you calculate a marginal platform fee for an invoice that crosses multiple lifetime billing thresholds, and when does splitting an invoice change the fee?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 13,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-26c45be01831efd18cec84072c39b721993b69d8fcaeadcf9b934989a1ba9bd3",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "calculate",
+              "phrase": false
+            },
+            {
+              "text": "marginal",
+              "phrase": false
+            },
+            {
+              "text": "platform",
+              "phrase": false
+            },
+            {
+              "text": "fee",
+              "phrase": false
+            },
+            {
+              "text": "invoice",
+              "phrase": false
+            },
+            {
+              "text": "crosses",
+              "phrase": false
+            },
+            {
+              "text": "multiple",
+              "phrase": false
+            },
+            {
+              "text": "lifetime",
+              "phrase": false
+            },
+            {
+              "text": "billing",
+              "phrase": false
+            },
+            {
+              "text": "thresholds,",
+              "phrase": false
+            },
+            {
+              "text": "does",
+              "phrase": false
+            },
+            {
+              "text": "splitting",
+              "phrase": false
+            },
+            {
+              "text": "change",
+              "phrase": false
+            },
+            {
+              "text": "fee?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-78bca4564abe85f5c8c1be97df134b3cb143a0488f5092af1cf9342c19aa49b7",
+      "hits": [
+        {
+          "objectId": "sha256-27cfccbd96fe8abd6464c9c47ea3e0cb1a31e2e09696fd76f6f0280cc33d1622",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-66ce7538eed0d0eace7a3a65787a4e25cef0d74ea381211045d564a3156fa004",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-0004414cffc0497f768ecc853841767b4daadf2bb1c990941bfd91e43d49a8fa",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-53e375013dc0bacb5b051186f3852eb9e27bad0a5083ddd0c794477768b73016",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-73f2406378e9e42d81df61c16e54e0d8ed952f08177c3b37aff2dce5e34ef44e"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-26c45be01831efd18cec84072c39b721993b69d8fcaeadcf9b934989a1ba9bd3",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-78bca4564abe85f5c8c1be97df134b3cb143a0488f5092af1cf9342c19aa49b7",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-27cfccbd96fe8abd6464c9c47ea3e0cb1a31e2e09696fd76f6f0280cc33d1622",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-66ce7538eed0d0eace7a3a65787a4e25cef0d74ea381211045d564a3156fa004",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-0004414cffc0497f768ecc853841767b4daadf2bb1c990941bfd91e43d49a8fa",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-53e375013dc0bacb5b051186f3852eb9e27bad0a5083ddd0c794477768b73016",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-722c649856cb17e05ea9118b9e939d9ac36d6f0691a3baea0eaccbcf2543798a"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-27cfccbd96fe8abd6464c9c47ea3e0cb1a31e2e09696fd76f6f0280cc33d1622",
+        "start": 0,
+        "end": 560
+      },
+      {
+        "objectId": "sha256-66ce7538eed0d0eace7a3a65787a4e25cef0d74ea381211045d564a3156fa004",
+        "start": 0,
+        "end": 890
+      },
+      {
+        "objectId": "sha256-0004414cffc0497f768ecc853841767b4daadf2bb1c990941bfd91e43d49a8fa",
+        "start": 0,
+        "end": 757
+      },
+      {
+        "objectId": "sha256-53e375013dc0bacb5b051186f3852eb9e27bad0a5083ddd0c794477768b73016",
+        "start": 0,
+        "end": 876
+      }
+    ]
+  }
+}

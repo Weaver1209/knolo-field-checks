@@ -1,0 +1,183 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "5dc9ea75ce07dc85d104a95870e9ea72e724c0e7d11ccd177e1169820981ee9b",
+    "stateRoot": "sha256-d2f6636f99d320f1000c29b4123f97b168da466addbca622db221c25aacbcdef"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_8240b20b828a4f98afbb08e3",
+    "createdAt": "2026-12-13T06:19:51.021Z",
+    "imageId": "skills",
+    "byteSha256": "5dc9ea75ce07dc85d104a95870e9ea72e724c0e7d11ccd177e1169820981ee9b",
+    "stateRoot": "sha256-d2f6636f99d320f1000c29b4123f97b168da466addbca622db221c25aacbcdef",
+    "query": "Why does January 1 sometimes belong to ISO week 53 of the previous year, and how do I compute the correct weekly report key?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 12,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-d2f6636f99d320f1000c29b4123f97b168da466addbca622db221c25aacbcdef",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "does",
+              "phrase": false
+            },
+            {
+              "text": "january",
+              "phrase": false
+            },
+            {
+              "text": "sometimes",
+              "phrase": false
+            },
+            {
+              "text": "belong",
+              "phrase": false
+            },
+            {
+              "text": "iso",
+              "phrase": false
+            },
+            {
+              "text": "week",
+              "phrase": false
+            },
+            {
+              "text": "previous",
+              "phrase": false
+            },
+            {
+              "text": "year,",
+              "phrase": false
+            },
+            {
+              "text": "compute",
+              "phrase": false
+            },
+            {
+              "text": "correct",
+              "phrase": false
+            },
+            {
+              "text": "weekly",
+              "phrase": false
+            },
+            {
+              "text": "report",
+              "phrase": false
+            },
+            {
+              "text": "key?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-945aae3c289802e5f991a2e0fe12de65d084bff4a6a83bd999276c166e7fe8bb",
+      "hits": [
+        {
+          "objectId": "sha256-5065e3fb3596b817a5eb345cf96161327389728dd8619a52f0205aa7caba8f47",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-87b6c3d347c2437619f46ce04107a2fe37e279a6e1a5669e07201d46c28152bb",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-03e9f8cc19087c64b36a3395d95b5fe60f3f2a96df431524241019b8ccfcdaba",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-030c60b489748bead85323b87b2b19c1ab45c9f502b94ecac2fa3c0219adf83a",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-0c3442922edbfaaa8b1d91ae81a34e52fddb4623ab5becad63bf4d9e7e4eaecc"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-d2f6636f99d320f1000c29b4123f97b168da466addbca622db221c25aacbcdef",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-945aae3c289802e5f991a2e0fe12de65d084bff4a6a83bd999276c166e7fe8bb",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-5065e3fb3596b817a5eb345cf96161327389728dd8619a52f0205aa7caba8f47",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-87b6c3d347c2437619f46ce04107a2fe37e279a6e1a5669e07201d46c28152bb",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-03e9f8cc19087c64b36a3395d95b5fe60f3f2a96df431524241019b8ccfcdaba",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-030c60b489748bead85323b87b2b19c1ab45c9f502b94ecac2fa3c0219adf83a",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-ea1da602f986fa44af3ebbdc9240cbf0a2182d23ed3c62e31943f4fd62bdf3f1"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-5065e3fb3596b817a5eb345cf96161327389728dd8619a52f0205aa7caba8f47",
+        "start": 0,
+        "end": 457
+      },
+      {
+        "objectId": "sha256-87b6c3d347c2437619f46ce04107a2fe37e279a6e1a5669e07201d46c28152bb",
+        "start": 0,
+        "end": 1212
+      },
+      {
+        "objectId": "sha256-03e9f8cc19087c64b36a3395d95b5fe60f3f2a96df431524241019b8ccfcdaba",
+        "start": 0,
+        "end": 495
+      },
+      {
+        "objectId": "sha256-030c60b489748bead85323b87b2b19c1ab45c9f502b94ecac2fa3c0219adf83a",
+        "start": 0,
+        "end": 867
+      }
+    ]
+  }
+}

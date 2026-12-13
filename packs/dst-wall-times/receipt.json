@@ -1,0 +1,175 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "d9c6de906a9115ac5cb7c1f1736a74d21f81db0e4a9236f6367271db21d25443",
+    "stateRoot": "sha256-fc8693b15fbe2078fa87b8f3b5b11942b031c59453fcbfc19f73fd130bc94894"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_6bea3359b18d4ad2924fe4f9",
+    "createdAt": "2026-12-13T06:19:48.966Z",
+    "imageId": "skills",
+    "byteSha256": "d9c6de906a9115ac5cb7c1f1736a74d21f81db0e4a9236f6367271db21d25443",
+    "stateRoot": "sha256-fc8693b15fbe2078fa87b8f3b5b11942b031c59453fcbfc19f73fd130bc94894",
+    "query": "How can I detect a skipped or repeated local time before scheduling a meeting across a daylight saving transition?",
+    "match": "any",
+    "hitCount": 4,
+    "durationMs": 11,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-fc8693b15fbe2078fa87b8f3b5b11942b031c59453fcbfc19f73fd130bc94894",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "detect",
+              "phrase": false
+            },
+            {
+              "text": "skipped",
+              "phrase": false
+            },
+            {
+              "text": "repeated",
+              "phrase": false
+            },
+            {
+              "text": "local",
+              "phrase": false
+            },
+            {
+              "text": "time",
+              "phrase": false
+            },
+            {
+              "text": "scheduling",
+              "phrase": false
+            },
+            {
+              "text": "meeting",
+              "phrase": false
+            },
+            {
+              "text": "across",
+              "phrase": false
+            },
+            {
+              "text": "daylight",
+              "phrase": false
+            },
+            {
+              "text": "saving",
+              "phrase": false
+            },
+            {
+              "text": "transition?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-c0fe3fc68a8e3d952987e8373a1142b31bc4a370cdf82405a33c69fe90879ac2",
+      "hits": [
+        {
+          "objectId": "sha256-0d5448b4fc41295ede74f0711e492b888374bc3cf5982771fc8739076b5833f5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a71222a23328e695f0a19e888dd9734faa65b770d6755f9b1ba64e4e26a58cc9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-873a18ddb0923f5ca23a2eb462f3f22a8e4d18630fcbdee5a210c0a0511a2f98",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-e1dd54ca6f37f2ff771b1b1d28b0476b673612b8affee3d9a87df219f6b4b341",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-0154a5b690378c6a14126e8da10aa4edfcdcf164c62ad99b927f927e6293d075"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-fc8693b15fbe2078fa87b8f3b5b11942b031c59453fcbfc19f73fd130bc94894",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-c0fe3fc68a8e3d952987e8373a1142b31bc4a370cdf82405a33c69fe90879ac2",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-0d5448b4fc41295ede74f0711e492b888374bc3cf5982771fc8739076b5833f5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a71222a23328e695f0a19e888dd9734faa65b770d6755f9b1ba64e4e26a58cc9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-873a18ddb0923f5ca23a2eb462f3f22a8e4d18630fcbdee5a210c0a0511a2f98",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-e1dd54ca6f37f2ff771b1b1d28b0476b673612b8affee3d9a87df219f6b4b341",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-82ca7df93cf9b40fe1f0f14ca054a890dfc5df9f450e9186a940966a30f0fa63"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-0d5448b4fc41295ede74f0711e492b888374bc3cf5982771fc8739076b5833f5",
+        "start": 0,
+        "end": 550
+      },
+      {
+        "objectId": "sha256-a71222a23328e695f0a19e888dd9734faa65b770d6755f9b1ba64e4e26a58cc9",
+        "start": 0,
+        "end": 788
+      },
+      {
+        "objectId": "sha256-873a18ddb0923f5ca23a2eb462f3f22a8e4d18630fcbdee5a210c0a0511a2f98",
+        "start": 0,
+        "end": 805
+      },
+      {
+        "objectId": "sha256-e1dd54ca6f37f2ff771b1b1d28b0476b673612b8affee3d9a87df219f6b4b341",
+        "start": 0,
+        "end": 1233
+      }
+    ]
+  }
+}

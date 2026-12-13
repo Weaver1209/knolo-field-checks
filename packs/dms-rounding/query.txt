@@ -1,0 +1,1 @@
+Why does 12.1 degrees display as 12°05′59″, and how should a DMS formatter carry seconds and preserve the hemisphere?

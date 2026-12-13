@@ -1,0 +1,199 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "0a94fcfedf2cd0fbd170b4f924fa18cddeb1a809967e47faacf53509b285b95f",
+    "stateRoot": "sha256-cfc756c78d290a811bde4e2d1d91b5aaf22b5a0a056cb2d8f119110a2a570654"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_6114ebb13adf4aff86f7b58d",
+    "createdAt": "2026-12-13T06:17:48.809Z",
+    "imageId": "skills",
+    "byteSha256": "0a94fcfedf2cd0fbd170b4f924fa18cddeb1a809967e47faacf53509b285b95f",
+    "stateRoot": "sha256-cfc756c78d290a811bde4e2d1d91b5aaf22b5a0a056cb2d8f119110a2a570654",
+    "query": "Why can three 0.05 invoice lines at a 10% rate differ by one cent between line rounding and invoice rounding, and how can a credit note reverse the exact charge?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 13,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-cfc756c78d290a811bde4e2d1d91b5aaf22b5a0a056cb2d8f119110a2a570654",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "three",
+              "phrase": false
+            },
+            {
+              "text": "0.05",
+              "phrase": false
+            },
+            {
+              "text": "invoice",
+              "phrase": false
+            },
+            {
+              "text": "lines",
+              "phrase": false
+            },
+            {
+              "text": "10%",
+              "phrase": false
+            },
+            {
+              "text": "rate",
+              "phrase": false
+            },
+            {
+              "text": "differ",
+              "phrase": false
+            },
+            {
+              "text": "one",
+              "phrase": false
+            },
+            {
+              "text": "cent",
+              "phrase": false
+            },
+            {
+              "text": "line",
+              "phrase": false
+            },
+            {
+              "text": "rounding",
+              "phrase": false
+            },
+            {
+              "text": "rounding,",
+              "phrase": false
+            },
+            {
+              "text": "credit",
+              "phrase": false
+            },
+            {
+              "text": "note",
+              "phrase": false
+            },
+            {
+              "text": "reverse",
+              "phrase": false
+            },
+            {
+              "text": "exact",
+              "phrase": false
+            },
+            {
+              "text": "charge?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-2f220a89724ea356bd04a19d89eb1d45311b34ed2b94890943e8824c3ca9e402",
+      "hits": [
+        {
+          "objectId": "sha256-0d6b8182ab8a5273385b34c929a8562a937c7b23f2ba29079d883acbc166d4c2",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4189490d4fef1dc47e2dc2d1ef02388b297318e10f886fd2de6f0c6df4426bd9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-57dca7a1f19ba7af55967ed82ed4a5d9ebb5633aa7ec839888b1b2a3ca14dee3",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d1bbe5a8a0eca2b3e84dad17c5b752bc0f392b958adc09da1f07b1fc358545cf",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-640766de7e53f7e15c16fb1648b486ac8cd6cc4d221423e343be6602f4cce5b8"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-cfc756c78d290a811bde4e2d1d91b5aaf22b5a0a056cb2d8f119110a2a570654",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-2f220a89724ea356bd04a19d89eb1d45311b34ed2b94890943e8824c3ca9e402",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-0d6b8182ab8a5273385b34c929a8562a937c7b23f2ba29079d883acbc166d4c2",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4189490d4fef1dc47e2dc2d1ef02388b297318e10f886fd2de6f0c6df4426bd9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-57dca7a1f19ba7af55967ed82ed4a5d9ebb5633aa7ec839888b1b2a3ca14dee3",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d1bbe5a8a0eca2b3e84dad17c5b752bc0f392b958adc09da1f07b1fc358545cf",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-65081d614e3d5f4618a30f3fb8632acbc52e5eec8fdebb46548f8e936ab84344"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-0d6b8182ab8a5273385b34c929a8562a937c7b23f2ba29079d883acbc166d4c2",
+        "start": 0,
+        "end": 454
+      },
+      {
+        "objectId": "sha256-4189490d4fef1dc47e2dc2d1ef02388b297318e10f886fd2de6f0c6df4426bd9",
+        "start": 0,
+        "end": 1169
+      },
+      {
+        "objectId": "sha256-57dca7a1f19ba7af55967ed82ed4a5d9ebb5633aa7ec839888b1b2a3ca14dee3",
+        "start": 0,
+        "end": 682
+      },
+      {
+        "objectId": "sha256-d1bbe5a8a0eca2b3e84dad17c5b752bc0f392b958adc09da1f07b1fc358545cf",
+        "start": 0,
+        "end": 983
+      }
+    ]
+  }
+}

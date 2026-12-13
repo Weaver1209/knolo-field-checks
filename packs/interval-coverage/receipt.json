@@ -1,0 +1,183 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "23f1c2bd1356cac36e0b8036c2405a0153edbf724f8417b9502794b2a0bb3d7a",
+    "stateRoot": "sha256-f4214c1f6c07a3e7dbf92e8534efe19a2f5b2efc6944730c348956bb0e5efa94"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_c6f3688ee9ab418e8d177a5d",
+    "createdAt": "2026-12-13T06:23:22.117Z",
+    "imageId": "skills",
+    "byteSha256": "23f1c2bd1356cac36e0b8036c2405a0153edbf724f8417b9502794b2a0bb3d7a",
+    "stateRoot": "sha256-f4214c1f6c07a3e7dbf92e8534efe19a2f5b2efc6944730c348956bb0e5efa94",
+    "query": "How do I compute total outage minutes and peak incident concurrency when timestamps overlap, abut or cross a reporting boundary?",
+    "match": "any",
+    "hitCount": 4,
+    "durationMs": 7,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-f4214c1f6c07a3e7dbf92e8534efe19a2f5b2efc6944730c348956bb0e5efa94",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "compute",
+              "phrase": false
+            },
+            {
+              "text": "total",
+              "phrase": false
+            },
+            {
+              "text": "outage",
+              "phrase": false
+            },
+            {
+              "text": "minutes",
+              "phrase": false
+            },
+            {
+              "text": "peak",
+              "phrase": false
+            },
+            {
+              "text": "incident",
+              "phrase": false
+            },
+            {
+              "text": "concurrency",
+              "phrase": false
+            },
+            {
+              "text": "timestamps",
+              "phrase": false
+            },
+            {
+              "text": "overlap,",
+              "phrase": false
+            },
+            {
+              "text": "abut",
+              "phrase": false
+            },
+            {
+              "text": "cross",
+              "phrase": false
+            },
+            {
+              "text": "reporting",
+              "phrase": false
+            },
+            {
+              "text": "boundary?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-52362587eaefaf3e38ec535c6ff019e43b7faca7098ebe96e5a2ad42891bca87",
+      "hits": [
+        {
+          "objectId": "sha256-09c368502c27c4d748f914ebc0e6a3df07c6b5126ea68b6736337298b8bf6ed5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-fe348a7c2b63decc7d6683bb6ff51bee50e8c10e9f6cf158f6147445cb5af37f",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-0f2897ed982d27473ec2a770a095cdb2b84687a480f8c18f918e629c3d798caa",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-8722625222dbc1d59904e62cf392cc8a0a83a9bad51ad9e44a6ee9d936f99c60",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-f2221e5cb01db9eee1d5e5b9d00c6f1a274da9b742fd2a5832ee6629e39d88bf"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-f4214c1f6c07a3e7dbf92e8534efe19a2f5b2efc6944730c348956bb0e5efa94",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-52362587eaefaf3e38ec535c6ff019e43b7faca7098ebe96e5a2ad42891bca87",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-09c368502c27c4d748f914ebc0e6a3df07c6b5126ea68b6736337298b8bf6ed5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-fe348a7c2b63decc7d6683bb6ff51bee50e8c10e9f6cf158f6147445cb5af37f",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-0f2897ed982d27473ec2a770a095cdb2b84687a480f8c18f918e629c3d798caa",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-8722625222dbc1d59904e62cf392cc8a0a83a9bad51ad9e44a6ee9d936f99c60",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-b3e2d86dd37fc8db0aaf90481a227c8c071c46c7162b90a5c066e9af1918f8b6"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-09c368502c27c4d748f914ebc0e6a3df07c6b5126ea68b6736337298b8bf6ed5",
+        "start": 0,
+        "end": 894
+      },
+      {
+        "objectId": "sha256-fe348a7c2b63decc7d6683bb6ff51bee50e8c10e9f6cf158f6147445cb5af37f",
+        "start": 0,
+        "end": 885
+      },
+      {
+        "objectId": "sha256-0f2897ed982d27473ec2a770a095cdb2b84687a480f8c18f918e629c3d798caa",
+        "start": 0,
+        "end": 386
+      },
+      {
+        "objectId": "sha256-8722625222dbc1d59904e62cf392cc8a0a83a9bad51ad9e44a6ee9d936f99c60",
+        "start": 0,
+        "end": 824
+      }
+    ]
+  }
+}

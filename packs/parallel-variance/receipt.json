@@ -1,0 +1,175 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "ea0c61b388ec02a34bcb4e982a4b1a054f612c52372ed553b9a3cf3384fb2f2b",
+    "stateRoot": "sha256-b118b8bc60f9a53dc13953bef9741c659623f20e6faf2144337ae77e7c9afe0e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_b8f823cd819d42e28a4ea2dc",
+    "createdAt": "2026-12-13T06:23:21.416Z",
+    "imageId": "skills",
+    "byteSha256": "ea0c61b388ec02a34bcb4e982a4b1a054f612c52372ed553b9a3cf3384fb2f2b",
+    "stateRoot": "sha256-b118b8bc60f9a53dc13953bef9741c659623f20e6faf2144337ae77e7c9afe0e",
+    "query": "How can I combine population or sample variance across uneven batches without losing variation between batch means?",
+    "match": "any",
+    "hitCount": 4,
+    "durationMs": 6,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-b118b8bc60f9a53dc13953bef9741c659623f20e6faf2144337ae77e7c9afe0e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "combine",
+              "phrase": false
+            },
+            {
+              "text": "population",
+              "phrase": false
+            },
+            {
+              "text": "sample",
+              "phrase": false
+            },
+            {
+              "text": "variance",
+              "phrase": false
+            },
+            {
+              "text": "across",
+              "phrase": false
+            },
+            {
+              "text": "uneven",
+              "phrase": false
+            },
+            {
+              "text": "batches",
+              "phrase": false
+            },
+            {
+              "text": "losing",
+              "phrase": false
+            },
+            {
+              "text": "variation",
+              "phrase": false
+            },
+            {
+              "text": "batch",
+              "phrase": false
+            },
+            {
+              "text": "means?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-06c7e8e71faaf03349fc792c3fbf78eb47d3ca47ad9acd5294d9d73f20430ca5",
+      "hits": [
+        {
+          "objectId": "sha256-1cf86b79a24e96ce96caedef9265f2db05e10632dcc120b5c58b9d6f1bfd90ac",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-cadf2afe090344c81bd138850ff50ac475be66579f3027ded48701557e87a0a7",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-ff3b8949706ede1197260452ac4315b2b01c626ece1b56a96a0f9ce3e8ad64c8",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-40e16467366bbb3b885bd04a3df38292a8c64323c583e17f86ae308c81aaafaf",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-76270946175a5376af951ad4b162966506685b20339e98dcf0061d2667a97511"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-b118b8bc60f9a53dc13953bef9741c659623f20e6faf2144337ae77e7c9afe0e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-06c7e8e71faaf03349fc792c3fbf78eb47d3ca47ad9acd5294d9d73f20430ca5",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-1cf86b79a24e96ce96caedef9265f2db05e10632dcc120b5c58b9d6f1bfd90ac",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-cadf2afe090344c81bd138850ff50ac475be66579f3027ded48701557e87a0a7",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-ff3b8949706ede1197260452ac4315b2b01c626ece1b56a96a0f9ce3e8ad64c8",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-40e16467366bbb3b885bd04a3df38292a8c64323c583e17f86ae308c81aaafaf",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-f2ee6d9a2fd25cc363323b57b9c135136b2b3e55a1de999f4bfd95f12deb3160"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-1cf86b79a24e96ce96caedef9265f2db05e10632dcc120b5c58b9d6f1bfd90ac",
+        "start": 0,
+        "end": 394
+      },
+      {
+        "objectId": "sha256-cadf2afe090344c81bd138850ff50ac475be66579f3027ded48701557e87a0a7",
+        "start": 0,
+        "end": 995
+      },
+      {
+        "objectId": "sha256-ff3b8949706ede1197260452ac4315b2b01c626ece1b56a96a0f9ce3e8ad64c8",
+        "start": 0,
+        "end": 862
+      },
+      {
+        "objectId": "sha256-40e16467366bbb3b885bd04a3df38292a8c64323c583e17f86ae308c81aaafaf",
+        "start": 0,
+        "end": 638
+      }
+    ]
+  }
+}

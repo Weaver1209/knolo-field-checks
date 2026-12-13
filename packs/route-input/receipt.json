@@ -1,0 +1,171 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "0174738660f9c73d5d3ca1f3de5adffafde59de6cb4198f88f359bbe8d99817c",
+    "stateRoot": "sha256-3708db6105222e7dbe5bd62867d211a893fffca8b71d6a2f30487e7e2af4d94b"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_b074b2ba89c8449dbda70d33",
+    "createdAt": "2026-12-13T06:17:50.945Z",
+    "imageId": "skills",
+    "byteSha256": "0174738660f9c73d5d3ca1f3de5adffafde59de6cb4198f88f359bbe8d99817c",
+    "stateRoot": "sha256-3708db6105222e7dbe5bd62867d211a893fffca8b71d6a2f30487e7e2af4d94b",
+    "query": "How can a directions form distinguish a decimal latitude and longitude pair from an address with numeric prefixes?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 13,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-3708db6105222e7dbe5bd62867d211a893fffca8b71d6a2f30487e7e2af4d94b",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "directions",
+              "phrase": false
+            },
+            {
+              "text": "form",
+              "phrase": false
+            },
+            {
+              "text": "distinguish",
+              "phrase": false
+            },
+            {
+              "text": "decimal",
+              "phrase": false
+            },
+            {
+              "text": "latitude",
+              "phrase": false
+            },
+            {
+              "text": "longitude",
+              "phrase": false
+            },
+            {
+              "text": "pair",
+              "phrase": false
+            },
+            {
+              "text": "address",
+              "phrase": false
+            },
+            {
+              "text": "numeric",
+              "phrase": false
+            },
+            {
+              "text": "prefixes?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-1fedafd0f40d46abe122d3838656fad4c445e74aa7cec1cf00ccaa06e8c85be7",
+      "hits": [
+        {
+          "objectId": "sha256-7d8823f24417ac7e78205ac8e98887b77ba0ec63dc650922817a283887a585c9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9463ba24fab1dcbf9a6bc2d4fd2132012ba8263ee2958c533a777b849870d18c",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9f5bc93db2b9001181957388d612ebe3f19b041fd47bd0b977895062d5c2d5a7",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a8e33737591aaad6cf7637fc19b324182ce89b5cc754ac05fa372a2f9fdefdd2",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-bf8e2e9cef0699427d75d889ca9b1828b08a46d77d75f08b3713b0f2280d61cb"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-3708db6105222e7dbe5bd62867d211a893fffca8b71d6a2f30487e7e2af4d94b",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-1fedafd0f40d46abe122d3838656fad4c445e74aa7cec1cf00ccaa06e8c85be7",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-7d8823f24417ac7e78205ac8e98887b77ba0ec63dc650922817a283887a585c9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9463ba24fab1dcbf9a6bc2d4fd2132012ba8263ee2958c533a777b849870d18c",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9f5bc93db2b9001181957388d612ebe3f19b041fd47bd0b977895062d5c2d5a7",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a8e33737591aaad6cf7637fc19b324182ce89b5cc754ac05fa372a2f9fdefdd2",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-a7c32c0abddce585d632028b596bc8b25cd441bb5786085e72e75314a3fd1ca0"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-7d8823f24417ac7e78205ac8e98887b77ba0ec63dc650922817a283887a585c9",
+        "start": 0,
+        "end": 934
+      },
+      {
+        "objectId": "sha256-9463ba24fab1dcbf9a6bc2d4fd2132012ba8263ee2958c533a777b849870d18c",
+        "start": 0,
+        "end": 579
+      },
+      {
+        "objectId": "sha256-9f5bc93db2b9001181957388d612ebe3f19b041fd47bd0b977895062d5c2d5a7",
+        "start": 0,
+        "end": 1044
+      },
+      {
+        "objectId": "sha256-a8e33737591aaad6cf7637fc19b324182ce89b5cc754ac05fa372a2f9fdefdd2",
+        "start": 0,
+        "end": 834
+      }
+    ]
+  }
+}

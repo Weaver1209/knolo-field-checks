@@ -1,0 +1,203 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "dd024b1daa7426bf7668c9dbbcf902fc9c61033bcf72546f55a4bdb5553f1286",
+    "stateRoot": "sha256-3cb781455624f7149b9c53e2003b1616898d3c4d2c1e78e14d22841f438887f3"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_5a388b6dd15a4e7db8abbc82",
+    "createdAt": "2026-12-13T06:17:47.282Z",
+    "imageId": "skills",
+    "byteSha256": "dd024b1daa7426bf7668c9dbbcf902fc9c61033bcf72546f55a4bdb5553f1286",
+    "stateRoot": "sha256-3cb781455624f7149b9c53e2003b1616898d3c4d2c1e78e14d22841f438887f3",
+    "query": "How can I import CSV account identifiers into Excel without losing leading zeros, converting scientific-looking text, or splitting names containing quoted commas and line breaks?",
+    "match": "any",
+    "hitCount": 4,
+    "durationMs": 10,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-3cb781455624f7149b9c53e2003b1616898d3c4d2c1e78e14d22841f438887f3",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "import",
+              "phrase": false
+            },
+            {
+              "text": "csv",
+              "phrase": false
+            },
+            {
+              "text": "account",
+              "phrase": false
+            },
+            {
+              "text": "identifiers",
+              "phrase": false
+            },
+            {
+              "text": "excel",
+              "phrase": false
+            },
+            {
+              "text": "losing",
+              "phrase": false
+            },
+            {
+              "text": "leading",
+              "phrase": false
+            },
+            {
+              "text": "zeros,",
+              "phrase": false
+            },
+            {
+              "text": "converting",
+              "phrase": false
+            },
+            {
+              "text": "scientific-looking",
+              "phrase": false
+            },
+            {
+              "text": "text,",
+              "phrase": false
+            },
+            {
+              "text": "splitting",
+              "phrase": false
+            },
+            {
+              "text": "names",
+              "phrase": false
+            },
+            {
+              "text": "containing",
+              "phrase": false
+            },
+            {
+              "text": "quoted",
+              "phrase": false
+            },
+            {
+              "text": "commas",
+              "phrase": false
+            },
+            {
+              "text": "line",
+              "phrase": false
+            },
+            {
+              "text": "breaks?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-44b38a09889a1aa9becfb8b6fb888f5741efdf4cbe2bea6e2f7636df16877f26",
+      "hits": [
+        {
+          "objectId": "sha256-32543da7cfc90b617960ddd5811a80c4e003cc3035a6ac87bfb7094d5617bb5b",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d7a52152ee3c9d891fc8c7c2c246a9952b992eeed2a05b673e49597c6a66047d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2e8fe8606af5824384e706fd48bdf8a54f101bb66cbd18564b3217804d432297",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-3da8ee16cc7c635ca8073b8d81906492432b47da852d84d223ca0309b589cf9a",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-4b8133a78a4bcbbd1c959f7ed5f90cbe43bf471cc207c2d50ec932962e13ac0b"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-3cb781455624f7149b9c53e2003b1616898d3c4d2c1e78e14d22841f438887f3",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-44b38a09889a1aa9becfb8b6fb888f5741efdf4cbe2bea6e2f7636df16877f26",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-32543da7cfc90b617960ddd5811a80c4e003cc3035a6ac87bfb7094d5617bb5b",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d7a52152ee3c9d891fc8c7c2c246a9952b992eeed2a05b673e49597c6a66047d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2e8fe8606af5824384e706fd48bdf8a54f101bb66cbd18564b3217804d432297",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-3da8ee16cc7c635ca8073b8d81906492432b47da852d84d223ca0309b589cf9a",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-7025b7a255fd7dbdb8d0b4b9eacbd9ab3011e31331094c46b44c7e3c3b10d9d6"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-32543da7cfc90b617960ddd5811a80c4e003cc3035a6ac87bfb7094d5617bb5b",
+        "start": 0,
+        "end": 1057
+      },
+      {
+        "objectId": "sha256-d7a52152ee3c9d891fc8c7c2c246a9952b992eeed2a05b673e49597c6a66047d",
+        "start": 0,
+        "end": 534
+      },
+      {
+        "objectId": "sha256-2e8fe8606af5824384e706fd48bdf8a54f101bb66cbd18564b3217804d432297",
+        "start": 0,
+        "end": 676
+      },
+      {
+        "objectId": "sha256-3da8ee16cc7c635ca8073b8d81906492432b47da852d84d223ca0309b589cf9a",
+        "start": 0,
+        "end": 1029
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "f14cb3030c9a6e43a9064f6d5e0fec63551b17e639c218320afeeb213cd36370",
+    "stateRoot": "sha256-49c67d44da6b8c54e4ed5cc38ed3a1e9567fc625c3ae476d61019ff679f90305"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_8dad6a986a0d4e8db65ea21e",
+    "createdAt": "2026-12-13T06:19:09.608Z",
+    "imageId": "skills",
+    "byteSha256": "f14cb3030c9a6e43a9064f6d5e0fec63551b17e639c218320afeeb213cd36370",
+    "stateRoot": "sha256-49c67d44da6b8c54e4ed5cc38ed3a1e9567fc625c3ae476d61019ff679f90305",
+    "query": "How should a vector search rank negative cosine matches when embedding dimensions change or a document has zero norm?",
+    "match": "any",
+    "hitCount": 4,
+    "durationMs": 8,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-49c67d44da6b8c54e4ed5cc38ed3a1e9567fc625c3ae476d61019ff679f90305",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "vector",
+              "phrase": false
+            },
+            {
+              "text": "search",
+              "phrase": false
+            },
+            {
+              "text": "rank",
+              "phrase": false
+            },
+            {
+              "text": "negative",
+              "phrase": false
+            },
+            {
+              "text": "cosine",
+              "phrase": false
+            },
+            {
+              "text": "matches",
+              "phrase": false
+            },
+            {
+              "text": "embedding",
+              "phrase": false
+            },
+            {
+              "text": "dimensions",
+              "phrase": false
+            },
+            {
+              "text": "change",
+              "phrase": false
+            },
+            {
+              "text": "document",
+              "phrase": false
+            },
+            {
+              "text": "zero",
+              "phrase": false
+            },
+            {
+              "text": "norm?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-3caafe5bec15438ea69e0157d516a803cc56b14accd4594806951a252176c4d1",
+      "hits": [
+        {
+          "objectId": "sha256-ff886d9bc36b93352438864d0645762cade777e46d0cc6ac010beda453d4f60e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-490f8f62371ba09052bace883c701ee4fc487b9ef4411fd138b7c39687e1afdc",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2b279b81442a368f22480c38406fa533f02190a679b03239a6ac6b7d39f359b9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4e3909b029d62e92a88d70385d6eb594e0da630fb4804c7452715c791fc1ac8c",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-79d2bd7e83f32acf84a666c42b7968da6ca719f70f0e5118b3df976b13555fa8"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-49c67d44da6b8c54e4ed5cc38ed3a1e9567fc625c3ae476d61019ff679f90305",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-3caafe5bec15438ea69e0157d516a803cc56b14accd4594806951a252176c4d1",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-ff886d9bc36b93352438864d0645762cade777e46d0cc6ac010beda453d4f60e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-490f8f62371ba09052bace883c701ee4fc487b9ef4411fd138b7c39687e1afdc",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2b279b81442a368f22480c38406fa533f02190a679b03239a6ac6b7d39f359b9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4e3909b029d62e92a88d70385d6eb594e0da630fb4804c7452715c791fc1ac8c",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-8fc0243466e3c1d17f2f4b0688dd352ee47f0f011aa65d0f3b66b33f73d03ceb"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-ff886d9bc36b93352438864d0645762cade777e46d0cc6ac010beda453d4f60e",
+        "start": 0,
+        "end": 744
+      },
+      {
+        "objectId": "sha256-490f8f62371ba09052bace883c701ee4fc487b9ef4411fd138b7c39687e1afdc",
+        "start": 0,
+        "end": 358
+      },
+      {
+        "objectId": "sha256-2b279b81442a368f22480c38406fa533f02190a679b03239a6ac6b7d39f359b9",
+        "start": 0,
+        "end": 804
+      },
+      {
+        "objectId": "sha256-4e3909b029d62e92a88d70385d6eb594e0da630fb4804c7452715c791fc1ac8c",
+        "start": 0,
+        "end": 972
+      }
+    ]
+  }
+}

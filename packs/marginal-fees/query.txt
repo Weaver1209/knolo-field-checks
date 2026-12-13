@@ -1,0 +1,1 @@
+How do you calculate a marginal platform fee for an invoice that crosses multiple lifetime billing thresholds, and when does splitting an invoice change the fee?

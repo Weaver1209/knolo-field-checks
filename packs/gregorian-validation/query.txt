@@ -1,0 +1,1 @@
+How do I reject invalid Gregorian leap days in a strict YYYY-MM-DD field without silently rolling them into March?

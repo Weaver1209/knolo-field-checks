@@ -1,0 +1,179 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "11826bfb31d9b90ca04c8e7025e19ef9854a29606f7bd3b55a8fc59216be685b",
+    "stateRoot": "sha256-a852f28e0fbfd261566e78131d27d57b63dcc9f1a69917821f2c1c6a6e76614f"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_3543f12203fb4e3b94af94ed",
+    "createdAt": "2026-12-13T06:17:49.509Z",
+    "imageId": "skills",
+    "byteSha256": "11826bfb31d9b90ca04c8e7025e19ef9854a29606f7bd3b55a8fc59216be685b",
+    "stateRoot": "sha256-a852f28e0fbfd261566e78131d27d57b63dcc9f1a69917821f2c1c6a6e76614f",
+    "query": "How do I reconcile duplicated bank references, equal amounts and a single net-of-fee receipt without double counting transactions?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 12,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-a852f28e0fbfd261566e78131d27d57b63dcc9f1a69917821f2c1c6a6e76614f",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "reconcile",
+              "phrase": false
+            },
+            {
+              "text": "duplicated",
+              "phrase": false
+            },
+            {
+              "text": "bank",
+              "phrase": false
+            },
+            {
+              "text": "references,",
+              "phrase": false
+            },
+            {
+              "text": "equal",
+              "phrase": false
+            },
+            {
+              "text": "amounts",
+              "phrase": false
+            },
+            {
+              "text": "single",
+              "phrase": false
+            },
+            {
+              "text": "net-of-fee",
+              "phrase": false
+            },
+            {
+              "text": "receipt",
+              "phrase": false
+            },
+            {
+              "text": "double",
+              "phrase": false
+            },
+            {
+              "text": "counting",
+              "phrase": false
+            },
+            {
+              "text": "transactions?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-13d2b3646dbb5f42c07015768e7b335fa9e30e9f54f7c86a686d0453e61473d3",
+      "hits": [
+        {
+          "objectId": "sha256-880c45252d34257a35f0d9e2007cc36f29e2354e5625edad46621c406b5fc25e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-15f0523f746127412cbdef56098b6430bdfb65a217c68af757e4e8c6b32c5190",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-40c647e4dd71a7d088c2db73a90c3af867c1ec5e216d720f7da81c934dd4d0c3",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-6978dddbb192d4659429e2d171e8f07cc5f0af62cfd8999240107263a548451f",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-471355da0c7903bf601691f7c40f02cdb70d0668323bc7876e85c327c7cb6cd1"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-a852f28e0fbfd261566e78131d27d57b63dcc9f1a69917821f2c1c6a6e76614f",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-13d2b3646dbb5f42c07015768e7b335fa9e30e9f54f7c86a686d0453e61473d3",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-880c45252d34257a35f0d9e2007cc36f29e2354e5625edad46621c406b5fc25e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-15f0523f746127412cbdef56098b6430bdfb65a217c68af757e4e8c6b32c5190",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-40c647e4dd71a7d088c2db73a90c3af867c1ec5e216d720f7da81c934dd4d0c3",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-6978dddbb192d4659429e2d171e8f07cc5f0af62cfd8999240107263a548451f",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-04b60f19d8d96580fb0eb2c5d8833f87238caae60fc58f9f65e0e1313b1b0afe"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-880c45252d34257a35f0d9e2007cc36f29e2354e5625edad46621c406b5fc25e",
+        "start": 0,
+        "end": 836
+      },
+      {
+        "objectId": "sha256-15f0523f746127412cbdef56098b6430bdfb65a217c68af757e4e8c6b32c5190",
+        "start": 0,
+        "end": 410
+      },
+      {
+        "objectId": "sha256-40c647e4dd71a7d088c2db73a90c3af867c1ec5e216d720f7da81c934dd4d0c3",
+        "start": 0,
+        "end": 1120
+      },
+      {
+        "objectId": "sha256-6978dddbb192d4659429e2d171e8f07cc5f0af62cfd8999240107263a548451f",
+        "start": 0,
+        "end": 957
+      }
+    ]
+  }
+}

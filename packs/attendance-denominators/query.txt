@@ -1,0 +1,1 @@
+How should an attendance dashboard calculate the class attendance rate and mean engagement when schedules differ and some present pupils have missing scores?

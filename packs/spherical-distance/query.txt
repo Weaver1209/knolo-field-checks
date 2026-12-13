@@ -1,0 +1,1 @@
+How do I calculate great-circle distance in metres for nearby, antimeridian-crossing and nearly antipodal points?

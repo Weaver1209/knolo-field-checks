@@ -1,0 +1,1 @@
+How do I compute an XYZ Web Mercator tile at the date line or the polar cutoff without requesting an out-of-range tile?

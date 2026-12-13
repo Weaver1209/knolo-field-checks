@@ -1,0 +1,1 @@
+How do I compute total outage minutes and peak incident concurrency when timestamps overlap, abut or cross a reporting boundary?

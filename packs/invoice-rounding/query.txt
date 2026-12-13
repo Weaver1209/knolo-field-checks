@@ -1,0 +1,1 @@
+Why can three 0.05 invoice lines at a 10% rate differ by one cent between line rounding and invoice rounding, and how can a credit note reverse the exact charge?

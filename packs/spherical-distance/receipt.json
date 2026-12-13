@@ -1,0 +1,167 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "db473c55a06bbec87b9dda66f8d45535b029b954207e963d699b3b21f0635eb6",
+    "stateRoot": "sha256-c541a81d0718fd3ac88fde7f45d9c47823f85bc56d90370351dabf96a6373bae"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_bd5f516c91154cc49e8f8bcd",
+    "createdAt": "2026-12-13T06:17:51.767Z",
+    "imageId": "skills",
+    "byteSha256": "db473c55a06bbec87b9dda66f8d45535b029b954207e963d699b3b21f0635eb6",
+    "stateRoot": "sha256-c541a81d0718fd3ac88fde7f45d9c47823f85bc56d90370351dabf96a6373bae",
+    "query": "How do I calculate great-circle distance in metres for nearby, antimeridian-crossing and nearly antipodal points?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 17,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-c541a81d0718fd3ac88fde7f45d9c47823f85bc56d90370351dabf96a6373bae",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "calculate",
+              "phrase": false
+            },
+            {
+              "text": "great-circle",
+              "phrase": false
+            },
+            {
+              "text": "distance",
+              "phrase": false
+            },
+            {
+              "text": "metres",
+              "phrase": false
+            },
+            {
+              "text": "nearby,",
+              "phrase": false
+            },
+            {
+              "text": "antimeridian-crossing",
+              "phrase": false
+            },
+            {
+              "text": "nearly",
+              "phrase": false
+            },
+            {
+              "text": "antipodal",
+              "phrase": false
+            },
+            {
+              "text": "points?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-7a81a643106474f3cb11011037e21dc365a8e37430ab3aa4a611f7bcf7e23666",
+      "hits": [
+        {
+          "objectId": "sha256-d038b2c649a00f5d9ba94bfeb5894b2f0f9df79b439d17383d2ba5fdec4f4e01",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b61ae9b556e43ff1c0e1b61afde8ab304522ed1da98ec5ba106bf4fe25209db0",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-ec3d19d08dca62874e77370d8e9007e130a04ba737ecc1c14c89fd2b54bb8141",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9cb8cb3daacb23bdb10fee4d74e498016fca231dd34b31cdc3260990c96dc15b",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-b66950a8b8bbf2867ba22d00a440b0e0e521e06632b2d14f218da5a037738e76"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-c541a81d0718fd3ac88fde7f45d9c47823f85bc56d90370351dabf96a6373bae",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-7a81a643106474f3cb11011037e21dc365a8e37430ab3aa4a611f7bcf7e23666",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-d038b2c649a00f5d9ba94bfeb5894b2f0f9df79b439d17383d2ba5fdec4f4e01",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b61ae9b556e43ff1c0e1b61afde8ab304522ed1da98ec5ba106bf4fe25209db0",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-ec3d19d08dca62874e77370d8e9007e130a04ba737ecc1c14c89fd2b54bb8141",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9cb8cb3daacb23bdb10fee4d74e498016fca231dd34b31cdc3260990c96dc15b",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-add8e1f379d287ac946a9fbc963a18fd3dea0c0c96fc33919decdd5404cbc3fb"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-d038b2c649a00f5d9ba94bfeb5894b2f0f9df79b439d17383d2ba5fdec4f4e01",
+        "start": 0,
+        "end": 765
+      },
+      {
+        "objectId": "sha256-b61ae9b556e43ff1c0e1b61afde8ab304522ed1da98ec5ba106bf4fe25209db0",
+        "start": 0,
+        "end": 1128
+      },
+      {
+        "objectId": "sha256-ec3d19d08dca62874e77370d8e9007e130a04ba737ecc1c14c89fd2b54bb8141",
+        "start": 0,
+        "end": 596
+      },
+      {
+        "objectId": "sha256-9cb8cb3daacb23bdb10fee4d74e498016fca231dd34b31cdc3260990c96dc15b",
+        "start": 0,
+        "end": 642
+      }
+    ]
+  }
+}

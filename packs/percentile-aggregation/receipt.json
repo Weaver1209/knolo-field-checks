@@ -1,0 +1,175 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "72a9fad3be3ddc9270dc2e6971fa0f691fbd88e896c59864a06553e44da4cbf3",
+    "stateRoot": "sha256-2c4af323549f13d7ca42c1210646c542e08e62ce98ad219cedf58cf786c9052a"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_ed949f15719e4b7e94485baa",
+    "createdAt": "2026-12-13T06:19:08.883Z",
+    "imageId": "skills",
+    "byteSha256": "72a9fad3be3ddc9270dc2e6971fa0f691fbd88e896c59864a06553e44da4cbf3",
+    "stateRoot": "sha256-2c4af323549f13d7ca42c1210646c542e08e62ce98ad219cedf58cf786c9052a",
+    "query": "How can I compute a fleet p95 from nonuniform request volumes when one server has a very slow tail?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 13,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-2c4af323549f13d7ca42c1210646c542e08e62ce98ad219cedf58cf786c9052a",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "compute",
+              "phrase": false
+            },
+            {
+              "text": "fleet",
+              "phrase": false
+            },
+            {
+              "text": "p95",
+              "phrase": false
+            },
+            {
+              "text": "nonuniform",
+              "phrase": false
+            },
+            {
+              "text": "request",
+              "phrase": false
+            },
+            {
+              "text": "volumes",
+              "phrase": false
+            },
+            {
+              "text": "one",
+              "phrase": false
+            },
+            {
+              "text": "server",
+              "phrase": false
+            },
+            {
+              "text": "very",
+              "phrase": false
+            },
+            {
+              "text": "slow",
+              "phrase": false
+            },
+            {
+              "text": "tail?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-beb137a5c6412738f18fe5acf7d9e623a4f585b5e1a01acd4ec029c9af98e4ab",
+      "hits": [
+        {
+          "objectId": "sha256-51a0c49e614ad2440883e66bcfb58423208e30c4a95b20773c6d380f250433aa",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-aca6996f071f6bd29cdf737fe34ac37f53471c2fd1c706708d1c0910b64c38e9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-7bef0d7e0c8fa5cacac7a2221c485562408407e6d8e52412b3e396f5462653ae",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a8cf1956a14790d1c141bef65a07203e4d15e74b5f38291e60e1955b6c82c960",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-c509d0e3d91b797936302fe28d5fcdcad0c91c520d50844c18478a0ee2e37cd7"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-2c4af323549f13d7ca42c1210646c542e08e62ce98ad219cedf58cf786c9052a",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-beb137a5c6412738f18fe5acf7d9e623a4f585b5e1a01acd4ec029c9af98e4ab",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-51a0c49e614ad2440883e66bcfb58423208e30c4a95b20773c6d380f250433aa",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-aca6996f071f6bd29cdf737fe34ac37f53471c2fd1c706708d1c0910b64c38e9",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-7bef0d7e0c8fa5cacac7a2221c485562408407e6d8e52412b3e396f5462653ae",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a8cf1956a14790d1c141bef65a07203e4d15e74b5f38291e60e1955b6c82c960",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-2a2ea81f506f70fe7508d705def9965f6cc1dc6ebd29cfa87ec19c4a0bddcc56"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-51a0c49e614ad2440883e66bcfb58423208e30c4a95b20773c6d380f250433aa",
+        "start": 0,
+        "end": 486
+      },
+      {
+        "objectId": "sha256-aca6996f071f6bd29cdf737fe34ac37f53471c2fd1c706708d1c0910b64c38e9",
+        "start": 0,
+        "end": 867
+      },
+      {
+        "objectId": "sha256-7bef0d7e0c8fa5cacac7a2221c485562408407e6d8e52412b3e396f5462653ae",
+        "start": 0,
+        "end": 433
+      },
+      {
+        "objectId": "sha256-a8cf1956a14790d1c141bef65a07203e4d15e74b5f38291e60e1955b6c82c960",
+        "start": 0,
+        "end": 946
+      }
+    ]
+  }
+}

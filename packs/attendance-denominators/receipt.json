@@ -1,0 +1,187 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b556b809b267d7cd3e4dfcbb7444af2102bef7470a1b262d2d168e2dbb926be5",
+    "stateRoot": "sha256-1c6fc42a11dc1349dd06e3cc1f54eaa79ca07cd85ea015f22261692d946b58e7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_e0b71be2be084b818a5d8c12",
+    "createdAt": "2026-12-13T06:17:46.542Z",
+    "imageId": "skills",
+    "byteSha256": "b556b809b267d7cd3e4dfcbb7444af2102bef7470a1b262d2d168e2dbb926be5",
+    "stateRoot": "sha256-1c6fc42a11dc1349dd06e3cc1f54eaa79ca07cd85ea015f22261692d946b58e7",
+    "query": "How should an attendance dashboard calculate the class attendance rate and mean engagement when schedules differ and some present pupils have missing scores?",
+    "match": "partial",
+    "hitCount": 4,
+    "durationMs": 11,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-1c6fc42a11dc1349dd06e3cc1f54eaa79ca07cd85ea015f22261692d946b58e7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "attendance",
+              "phrase": false
+            },
+            {
+              "text": "dashboard",
+              "phrase": false
+            },
+            {
+              "text": "calculate",
+              "phrase": false
+            },
+            {
+              "text": "class",
+              "phrase": false
+            },
+            {
+              "text": "rate",
+              "phrase": false
+            },
+            {
+              "text": "mean",
+              "phrase": false
+            },
+            {
+              "text": "engagement",
+              "phrase": false
+            },
+            {
+              "text": "schedules",
+              "phrase": false
+            },
+            {
+              "text": "differ",
+              "phrase": false
+            },
+            {
+              "text": "some",
+              "phrase": false
+            },
+            {
+              "text": "present",
+              "phrase": false
+            },
+            {
+              "text": "pupils",
+              "phrase": false
+            },
+            {
+              "text": "missing",
+              "phrase": false
+            },
+            {
+              "text": "scores?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-3c66074db93350c171499691b7777a02fdf0aac252a3ab7b8b47b6118f79e079",
+      "hits": [
+        {
+          "objectId": "sha256-64e8590ac01d9b7f9d4664e36cd850209c2e42ca728d9cd7418922fce482691a",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-856e2cbf95950f6537e87ed7c4177a2e631d409ea7c825303635f9e81c14d40f",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-097616faa9c0369a3d14a3d44782ea6e36676e6df05ec39b0cf330b368a2f9f5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-035c4bd913baa9fdb2fb9e00c5da200bc1d51d3ebb41f97f20a7124f872b2e77",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-e145d1f5613b0f92f8ea16f60638aadd1550c5d545551feffe0d127790a226c1"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-1c6fc42a11dc1349dd06e3cc1f54eaa79ca07cd85ea015f22261692d946b58e7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-3c66074db93350c171499691b7777a02fdf0aac252a3ab7b8b47b6118f79e079",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-64e8590ac01d9b7f9d4664e36cd850209c2e42ca728d9cd7418922fce482691a",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-856e2cbf95950f6537e87ed7c4177a2e631d409ea7c825303635f9e81c14d40f",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-097616faa9c0369a3d14a3d44782ea6e36676e6df05ec39b0cf330b368a2f9f5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-035c4bd913baa9fdb2fb9e00c5da200bc1d51d3ebb41f97f20a7124f872b2e77",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-6bda40fd715e94a07439423297caf55005bc0b088ed84bf2e2dc00a3bd15af1c"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-64e8590ac01d9b7f9d4664e36cd850209c2e42ca728d9cd7418922fce482691a",
+        "start": 0,
+        "end": 800
+      },
+      {
+        "objectId": "sha256-856e2cbf95950f6537e87ed7c4177a2e631d409ea7c825303635f9e81c14d40f",
+        "start": 0,
+        "end": 414
+      },
+      {
+        "objectId": "sha256-097616faa9c0369a3d14a3d44782ea6e36676e6df05ec39b0cf330b368a2f9f5",
+        "start": 0,
+        "end": 1061
+      },
+      {
+        "objectId": "sha256-035c4bd913baa9fdb2fb9e00c5da200bc1d51d3ebb41f97f20a7124f872b2e77",
+        "start": 0,
+        "end": 1037
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+How do I compute the smallest longitude bounding box across the antimeridian and split it for a database query?
